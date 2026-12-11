@@ -6,7 +6,8 @@ import {Component, ElementRef, Input} from '@angular/core';
 @Component({
   selector: 'work-carousel-inbox',
   templateUrl: './work-carousel-inbox.component.html',
-  styleUrls: ['./work-carousel.component.scss']
+  styleUrls: ['./work-carousel.component.scss'],
+  standalone: false
 })
 export class WorkCarouselInboxComponent {
   currentSlide = 1;

@@ -9,7 +9,8 @@ import {Component, OnInit} from '@angular/core';
     </div>
   </footer>
   `,
-  styleUrls: ['./site-footer.component.scss']
+  styleUrls: ['./site-footer.component.scss'],
+  standalone: false
 })
 export class SiteFooterComponent implements OnInit {
   currentYear: number;

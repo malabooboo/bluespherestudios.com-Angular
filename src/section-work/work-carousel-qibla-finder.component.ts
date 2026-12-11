@@ -6,7 +6,8 @@ import {Component, ElementRef, Input} from '@angular/core';
 @Component({
   selector: 'work-carousel-qibla-finder',
   templateUrl: './work-carousel-qibla-finder.component.html',
-  styleUrls: ['./work-carousel.component.scss']
+  styleUrls: ['./work-carousel.component.scss'],
+  standalone: false
 })
 export class WorkCarouselQiblaFinderComponent {
   currentSlide = 1;
