@@ -8,6 +8,7 @@ import {Component, OnInit} from '@angular/core';
   selector: 'section-work',
   templateUrl: './section-work.component.html',
   styleUrls: ['./section-work.component.scss'],
+  standalone: false,
   animations: [
     trigger('fadeAnimation', [
       transition(':enter', [

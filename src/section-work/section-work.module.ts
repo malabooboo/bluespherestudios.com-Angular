@@ -1,5 +1,5 @@
 import {NgModule} from '@angular/core';
-import {BrowserModule} from '@angular/platform-browser';
+import {CommonModule} from '@angular/common';
 
 import {SectionWorkComponent} from './section-work.component';
 import {WorkCarouselInboxComponent} from './work-carousel-inbox.component';
@@ -19,7 +19,7 @@ import {WorkCarouselStadiaComponent} from './work-carousel-stadia.component';
     WorkCarouselCloudBlogComponent,
     WorkCarouselStadiaComponent,
   ],
-  imports: [BrowserModule],
+  imports: [CommonModule],
   exports: [SectionWorkComponent],
 })
 export class SectionWorkModule {}

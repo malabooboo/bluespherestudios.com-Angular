@@ -6,7 +6,8 @@ import {Component, ElementRef, Input} from '@angular/core';
 @Component({
   selector: 'work-carousel-petra',
   templateUrl: './work-carousel-petra.component.html',
-  styleUrls: ['./work-carousel.component.scss']
+  styleUrls: ['./work-carousel.component.scss'],
+  standalone: false
 })
 export class WorkCarouselPetraComponent {
   currentSlide = 1;

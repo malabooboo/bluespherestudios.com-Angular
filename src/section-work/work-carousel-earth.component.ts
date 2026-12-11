@@ -6,7 +6,8 @@ import {Component, ElementRef, Input} from '@angular/core';
 @Component({
   selector: 'work-carousel-google-earth',
   templateUrl: './work-carousel-earth.component.html',
-  styleUrls: ['./work-carousel.component.scss']
+  styleUrls: ['./work-carousel.component.scss'],
+  standalone: false
 })
 export class WorkCarouselEarthComponent {
   currentSlide = 1;

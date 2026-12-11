@@ -1,5 +1,5 @@
-@import '../shared/scss/vars';
-@import '../shared/scss/mixins';
+@use '../shared/scss/vars' as *;
+@use '../shared/scss/mixins' as *;
 
 .carousel__slides {
   position: relative;

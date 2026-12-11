@@ -1,5 +1,5 @@
-@import '../shared/scss/vars';
-@import '../shared/scss/mixins';
+@use '../shared/scss/vars' as *;
+@use '../shared/scss/mixins' as *;
 
 $header-height: 70px;
 
@@ -21,12 +21,11 @@ $header-height: 70px;
   background-color: #223c6e;
   color: $color-white;
   transform: translateY(0);
+  @include app-nav-animation;
 
   @include tablet {
     height: 70px;
   }
-
-  @include app-nav-animation;
 }
 
 .header--up {

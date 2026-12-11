@@ -14,7 +14,8 @@ import {SectionService} from '@services/section.service';
 @Component({
   selector: 'site-header',
   templateUrl: './site-header.component.html',
-  styleUrls: ['./site-header.component.scss']
+  styleUrls: ['./site-header.component.scss'],
+  standalone: false
 })
 export class SiteHeaderComponent implements OnInit, AfterViewInit {
   /** The fixed or relative state of the nav. */

@@ -21,7 +21,8 @@ const VISUAL_OFFSET = 120;
   selector: 'app',
   templateUrl: './app.component.ng.html',
   styleUrls: ['./app.component.scss'],
-  encapsulation: ViewEncapsulation.None
+  encapsulation: ViewEncapsulation.None,
+  standalone: false
 })
 export class AppComponent implements OnInit {
   @ViewChild('homeSection', {static: false}) homeSection: ElementRef;

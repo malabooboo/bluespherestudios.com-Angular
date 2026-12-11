@@ -6,7 +6,8 @@ import {Component, ElementRef, Input} from '@angular/core';
 @Component({
   selector: 'work-carousel-google-stadia',
   templateUrl: './work-carousel-stadia.component.html',
-  styleUrls: ['./work-carousel.component.scss']
+  styleUrls: ['./work-carousel.component.scss'],
+  standalone: false
 })
 export class WorkCarouselStadiaComponent {
   currentSlide = 1;
